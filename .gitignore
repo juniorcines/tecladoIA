@@ -1,0 +1,17 @@
+# iOS
+ios/build/
+ios/DerivedData/
+*.ipa
+dist/
+xcuserdata/
+*.xcuserstate
+
+# Android
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+*.apk.orig
+
+# macOS
+.DS_Store

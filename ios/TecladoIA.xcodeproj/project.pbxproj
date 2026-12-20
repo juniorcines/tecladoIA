@@ -1,0 +1,400 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		E10000000000000000000001 /* TecladoIAApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000001 /* TecladoIAApp.swift */; };
+		E10000000000000000000002 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000002 /* SettingsView.swift */; };
+		E10000000000000000000003 /* AiClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = C10000000000000000000001 /* AiClient.swift */; };
+		E10000000000000000000004 /* Predictor.swift in Sources */ = {isa = PBXBuildFile; fileRef = C10000000000000000000002 /* Predictor.swift */; };
+		E10000000000000000000005 /* Settings.swift in Sources */ = {isa = PBXBuildFile; fileRef = C10000000000000000000003 /* Settings.swift */; };
+		E10000000000000000000006 /* TecladoIAKeyboard.appex in Embed App Extensions */ = {isa = PBXBuildFile; fileRef = D10000000000000000000002 /* TecladoIAKeyboard.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		E10000000000000000000007 /* KeyboardViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000001 /* KeyboardViewController.swift */; };
+		E10000000000000000000008 /* KeyboardUI.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000002 /* KeyboardUI.swift */; };
+		E10000000000000000000009 /* AiClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = C10000000000000000000001 /* AiClient.swift */; };
+		E10000000000000000000010 /* Predictor.swift in Sources */ = {isa = PBXBuildFile; fileRef = C10000000000000000000002 /* Predictor.swift */; };
+		E10000000000000000000011 /* Settings.swift in Sources */ = {isa = PBXBuildFile; fileRef = C10000000000000000000003 /* Settings.swift */; };
+		E10000000000000000000012 /* dicts in Resources */ = {isa = PBXBuildFile; fileRef = C10000000000000000000004 /* dicts */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		110000000000000000000003 /* Embed App Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				E10000000000000000000006 /* TecladoIAKeyboard.appex in Embed App Extensions */,
+			);
+			name = "Embed App Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		A10000000000000000000001 /* TecladoIAApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TecladoIAApp.swift; sourceTree = "<group>"; };
+		A10000000000000000000002 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		A10000000000000000000003 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		A10000000000000000000004 /* TecladoIA.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = TecladoIA.entitlements; sourceTree = "<group>"; };
+		B10000000000000000000001 /* KeyboardViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeyboardViewController.swift; sourceTree = "<group>"; };
+		B10000000000000000000002 /* KeyboardUI.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeyboardUI.swift; sourceTree = "<group>"; };
+		B10000000000000000000003 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		B10000000000000000000004 /* TecladoIAKeyboard.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = TecladoIAKeyboard.entitlements; sourceTree = "<group>"; };
+		C10000000000000000000001 /* AiClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AiClient.swift; sourceTree = "<group>"; };
+		C10000000000000000000002 /* Predictor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Predictor.swift; sourceTree = "<group>"; };
+		C10000000000000000000003 /* Settings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Settings.swift; sourceTree = "<group>"; };
+		C10000000000000000000004 /* dicts */ = {isa = PBXFileReference; lastKnownFileType = folder; path = dicts; sourceTree = "<group>"; };
+		D10000000000000000000001 /* TecladoIA.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = TecladoIA.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		D10000000000000000000002 /* TecladoIAKeyboard.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = TecladoIAKeyboard.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		110000000000000000000002 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		110000000000000000000005 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		F10000000000000000000001 = {
+			isa = PBXGroup;
+			children = (
+				F10000000000000000000002 /* TecladoIA */,
+				F10000000000000000000003 /* TecladoIAKeyboard */,
+				F10000000000000000000004 /* Shared */,
+				F10000000000000000000005 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		F10000000000000000000002 /* TecladoIA */ = {
+			isa = PBXGroup;
+			children = (
+				A10000000000000000000001 /* TecladoIAApp.swift */,
+				A10000000000000000000002 /* SettingsView.swift */,
+				A10000000000000000000003 /* Info.plist */,
+				A10000000000000000000004 /* TecladoIA.entitlements */,
+			);
+			path = TecladoIA;
+			sourceTree = "<group>";
+		};
+		F10000000000000000000003 /* TecladoIAKeyboard */ = {
+			isa = PBXGroup;
+			children = (
+				B10000000000000000000001 /* KeyboardViewController.swift */,
+				B10000000000000000000002 /* KeyboardUI.swift */,
+				B10000000000000000000003 /* Info.plist */,
+				B10000000000000000000004 /* TecladoIAKeyboard.entitlements */,
+			);
+			path = TecladoIAKeyboard;
+			sourceTree = "<group>";
+		};
+		F10000000000000000000004 /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				C10000000000000000000001 /* AiClient.swift */,
+				C10000000000000000000002 /* Predictor.swift */,
+				C10000000000000000000003 /* Settings.swift */,
+				C10000000000000000000004 /* dicts */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		F10000000000000000000005 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				D10000000000000000000001 /* TecladoIA.app */,
+				D10000000000000000000002 /* TecladoIAKeyboard.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		210000000000000000000001 /* TecladoIA */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 310000000000000000000002 /* Build configuration list for PBXNativeTarget "TecladoIA" */;
+			buildPhases = (
+				110000000000000000000001 /* Sources */,
+				110000000000000000000002 /* Frameworks */,
+				110000000000000000000003 /* Embed App Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = TecladoIA;
+			productName = TecladoIA;
+			productReference = D10000000000000000000001 /* TecladoIA.app */;
+			productType = "com.apple.product-type.application";
+		};
+		210000000000000000000002 /* TecladoIAKeyboard */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 310000000000000000000003 /* Build configuration list for PBXNativeTarget "TecladoIAKeyboard" */;
+			buildPhases = (
+				110000000000000000000004 /* Sources */,
+				110000000000000000000005 /* Frameworks */,
+				110000000000000000000006 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = TecladoIAKeyboard;
+			productName = TecladoIAKeyboard;
+			productReference = D10000000000000000000002 /* TecladoIAKeyboard.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		410000000000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					210000000000000000000001 = {
+						CreatedOnToolsVersion = 15.0;
+					};
+					210000000000000000000002 = {
+						CreatedOnToolsVersion = 15.0;
+					};
+				};
+			};
+			buildConfigurationList = 310000000000000000000001 /* Build configuration list for PBXProject "TecladoIA" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = es;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				es,
+				Base,
+			);
+			mainGroup = F10000000000000000000001;
+			productRefGroup = F10000000000000000000005 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				210000000000000000000001 /* TecladoIA */,
+				210000000000000000000002 /* TecladoIAKeyboard */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		110000000000000000000006 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E10000000000000000000012 /* dicts in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		110000000000000000000001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E10000000000000000000001 /* TecladoIAApp.swift in Sources */,
+				E10000000000000000000002 /* SettingsView.swift in Sources */,
+				E10000000000000000000003 /* AiClient.swift in Sources */,
+				E10000000000000000000004 /* Predictor.swift in Sources */,
+				E10000000000000000000005 /* Settings.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		110000000000000000000004 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E10000000000000000000007 /* KeyboardViewController.swift in Sources */,
+				E10000000000000000000008 /* KeyboardUI.swift in Sources */,
+				E10000000000000000000009 /* AiClient.swift in Sources */,
+				E10000000000000000000010 /* Predictor.swift in Sources */,
+				E10000000000000000000011 /* Settings.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		510000000000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				ENABLE_TESTABILITY = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		510000000000000000000002 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		510000000000000000000003 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = TecladoIA/TecladoIA.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = TecladoIA/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.tecladoia;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		510000000000000000000004 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = TecladoIA/TecladoIA.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = TecladoIA/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.tecladoia;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		510000000000000000000005 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = TecladoIAKeyboard/TecladoIAKeyboard.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = TecladoIAKeyboard/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../../Frameworks",
+					"@loader_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.tecladoia.keyboard;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		510000000000000000000006 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = TecladoIAKeyboard/TecladoIAKeyboard.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = TecladoIAKeyboard/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../../Frameworks",
+					"@loader_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.tecladoia.keyboard;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		310000000000000000000001 /* Build configuration list for PBXProject "TecladoIA" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				510000000000000000000001 /* Debug */,
+				510000000000000000000002 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		310000000000000000000002 /* Build configuration list for PBXNativeTarget "TecladoIA" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				510000000000000000000003 /* Debug */,
+				510000000000000000000004 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		310000000000000000000003 /* Build configuration list for PBXNativeTarget "TecladoIAKeyboard" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				510000000000000000000005 /* Debug */,
+				510000000000000000000006 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 410000000000000000000001 /* Project object */;
+}

@@ -1,0 +1,26 @@
+{
+  "project": "TecladoIA",
+  "platform": "ios",
+  "github": {
+    "owner": "juniorcines",
+    "repo": "tecladoIA"
+  },
+  "ios": {
+    "path": "ios",
+    "scheme": "TecladoIA",
+    "bundleId": "com.tecladoia",
+    "extensions": [
+      "com.tecladoia.keyboard"
+    ],
+    "configuration": "Debug"
+  },
+  "defaultProfile": "development",
+  "profiles": {
+    "development": {
+      "distribution": "development"
+    },
+    "store": {
+      "distribution": "store"
+    }
+  }
+}
