@@ -1,10 +1,12 @@
 {
-  "project": "TecladoIA",
+  "project": "tecladoIA",
   "platform": "ios",
   "github": {
     "owner": "juniorcines",
     "repo": "tecladoIA"
   },
+  "codemagic": {},
+  "bitrise": {},
   "ios": {
     "path": "ios",
     "scheme": "TecladoIA",
@@ -14,6 +16,12 @@
     ],
     "configuration": "Debug"
   },
+  "flutter": {
+    "watch": {}
+  },
+  "reactNative": {},
+  "kmp": {},
+  "mobai": {},
   "defaultProfile": "development",
   "profiles": {
     "development": {
